@@ -1,0 +1,48 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Power Star (PCV)",
+      "category": "pipes",
+      "description": "This is a good quality pipe.We will have a good delivery service for our customers.",
+      "price": 18500,
+      "unit": "piece",
+      "stock": 200,
+      "image": "https://i.postimg.cc/HnCYmDwR/power-star.jpg",
+      "features": []
+    },
+    {
+      "id": 2,
+      "name": "GMT",
+      "category": "pipes",
+      "description": "This is a good quality pipe. We will have a good delivery service for our customers.",
+      "price": 17500,
+      "unit": "piece",
+      "stock": 200,
+      "image": "https://i.postimg.cc/ZRDT9vhT/gmt.jpg",
+      "features": []
+    },
+    {
+      "id": 3,
+      "name": "TTA (1.5\")",
+      "category": "pipes",
+      "description": "This is a good quality pipe.We will have a good delivery service for our customers.",
+      "price": 12500,
+      "unit": "piece",
+      "stock": 200,
+      "image": "https://i.postimg.cc/B6NrYjZJ/TTA1.jpg",
+      "features": []
+    },
+    {
+      "id": 4,
+      "name": "TTA (2\")",
+      "category": "pipes",
+      "description": "This is a good quality pipe.We will have a good delivery service for our customers.",
+      "price": 19500,
+      "unit": "piece",
+      "stock": 200,
+      "image": "https://i.postimg.cc/Pr0QWSMy/TTA.jpg",
+      "features": []
+    }
+  ]
+}
